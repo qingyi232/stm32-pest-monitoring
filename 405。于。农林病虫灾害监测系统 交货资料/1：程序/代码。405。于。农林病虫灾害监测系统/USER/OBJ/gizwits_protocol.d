@@ -1,0 +1,12 @@
+.\obj\gizwits_protocol.o: ..\DRIVE\Giz\gizwits_protocol.c
+.\obj\gizwits_protocol.o: ..\DRIVE\Giz\Utils\ringBuffer.h
+.\obj\gizwits_protocol.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\gizwits_protocol.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\gizwits_protocol.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdlib.h
+.\obj\gizwits_protocol.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\string.h
+.\obj\gizwits_protocol.o: ..\DRIVE\Giz\gizwits_product.h
+.\obj\gizwits_protocol.o: ..\DRIVE\Giz\gizwits_protocol.h
+.\obj\gizwits_protocol.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdbool.h
+.\obj\gizwits_protocol.o: ..\DRIVE\Giz\Utils\common.h
+.\obj\gizwits_protocol.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\ctype.h
+.\obj\gizwits_protocol.o: ..\DRIVE\Giz\Utils\dataPointTools.h

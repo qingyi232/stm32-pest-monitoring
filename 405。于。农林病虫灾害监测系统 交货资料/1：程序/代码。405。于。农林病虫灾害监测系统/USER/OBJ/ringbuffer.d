@@ -1,0 +1,9 @@
+.\obj\ringbuffer.o: ..\DRIVE\Giz\Utils\ringbuffer.c
+.\obj\ringbuffer.o: ..\DRIVE\Giz\Utils\ringBuffer.h
+.\obj\ringbuffer.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\ringbuffer.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\ringbuffer.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdlib.h
+.\obj\ringbuffer.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\string.h
+.\obj\ringbuffer.o: ..\DRIVE\Giz\Utils\common.h
+.\obj\ringbuffer.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\stdbool.h
+.\obj\ringbuffer.o: D:\3---HardWare_APP\1_MDK535\ARM\ARMCC\Bin\..\include\ctype.h

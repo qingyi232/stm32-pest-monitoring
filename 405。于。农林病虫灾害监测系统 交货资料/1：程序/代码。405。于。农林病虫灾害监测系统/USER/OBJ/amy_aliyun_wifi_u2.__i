@@ -1,0 +1,4 @@
+--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I .\_Main -I ..\SYSTEM -I ..\DRIVE\STM32F10x_FWLib\inc -I ..\DRIVE\PLATFORM -I ..\DRIVE\BSP
+-IG:\4---Hardware-APP\4---MDK-V535\Keil\STM32F1xx_DFP\2.3.0\Device\Include
+-D__UVISION_VERSION="535" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER
+-o .\obj\amy_aliyun_wifi_u2.o --omf_browse .\obj\amy_aliyun_wifi_u2.crf --depend .\obj\amy_aliyun_wifi_u2.d "..\DRIVE\BSP\Amy_AliYun\Amy_AliYun_wifi_u2.c"
